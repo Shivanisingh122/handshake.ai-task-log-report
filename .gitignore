@@ -1,0 +1,5 @@
+environment/solution_hint.py
+evidence_*.json
+*.pyc
+__pycache__/
+.local_test/
